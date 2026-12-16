@@ -1,7 +1,7 @@
 ## NobodySpecial
 
-enjoy my website :3
+# Personal page
 
-probably gonna move off of here onto nekoweb cus they have some useful stuff 
+I might gonna move off of here onto nekoweb eventually
 
 https://nshjck.github.io
