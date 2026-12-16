@@ -40,6 +40,12 @@ h1 {
     justify-content: center;
 }
 
+@media (max-width: 700px) {
+    h1 {
+        font-size: 36px;
+    }
+}
+
 h3 {
     margin: 19px 0;
 }
@@ -139,7 +145,7 @@ fieldset {
 
 .hotline {
     color: var(--hotline-bling-pink);
-    margin-bottom: 0px;
+    margin: 0px;
 }
 
 .hotline a:hover {
